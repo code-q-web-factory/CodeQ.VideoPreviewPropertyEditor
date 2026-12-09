@@ -1,5 +1,7 @@
 # CodeQ.VideoPreviewPropertyEditor
 
+> Alpha Version
+
 A Neos inspector editor for the preview image of a video. It shows the Neos image editor and adds the button "Take preview image from video": the editor scrubs the video to a frame in the inspector, and "Use this image" uploads that frame as a JPEG to the media library and sets it as the preview image.
 
 The texts are available in English and German.
