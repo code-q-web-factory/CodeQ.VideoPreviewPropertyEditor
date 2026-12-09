@@ -1,0 +1,12 @@
+Neos:
+  Neos:
+    userInterface:
+      translation:
+        autoInclude:
+          'CodeQ.VideoPreviewPropertyEditor':
+            - Main
+    Ui:
+      resources:
+        javascript:
+          'CodeQ.VideoPreviewPropertyEditor':
+            resource: 'resource://CodeQ.VideoPreviewPropertyEditor/Public/UserInterface/Plugin.js'

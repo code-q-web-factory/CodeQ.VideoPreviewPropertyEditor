@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file original="" product-name="CodeQ.VideoPreviewPropertyEditor" source-language="en" target-language="de" datatype="plaintext">
+        <body>
+            <trans-unit id="takeFromVideo" xml:space="preserve">
+                <source>Take preview image from video</source>
+                <target xml:lang="de" state="translated">Vorschaubild aus Video übernehmen</target>
+            </trans-unit>
+            <trans-unit id="loadingVideo" xml:space="preserve">
+                <source>Loading video …</source>
+                <target xml:lang="de" state="translated">Video wird geladen …</target>
+            </trans-unit>
+            <trans-unit id="chooseFrameHint" xml:space="preserve">
+                <source>Move to the moment that should appear as the preview image.</source>
+                <target xml:lang="de" state="translated">Spule zu der Stelle, die als Vorschaubild erscheinen soll.</target>
+            </trans-unit>
+            <trans-unit id="useFrame" xml:space="preserve">
+                <source>Use this image</source>
+                <target xml:lang="de" state="translated">Dieses Bild verwenden</target>
+            </trans-unit>
+            <trans-unit id="saving" xml:space="preserve">
+                <source>Saving …</source>
+                <target xml:lang="de" state="translated">Wird gespeichert …</target>
+            </trans-unit>
+            <trans-unit id="cancel" xml:space="preserve">
+                <source>Cancel</source>
+                <target xml:lang="de" state="translated">Abbrechen</target>
+            </trans-unit>
+            <trans-unit id="videoLoadError" xml:space="preserve">
+                <source>The video could not be loaded.</source>
+                <target xml:lang="de" state="translated">Das Video konnte nicht geladen werden.</target>
+            </trans-unit>
+            <trans-unit id="saveError" xml:space="preserve">
+                <source>The preview image could not be saved.</source>
+                <target xml:lang="de" state="translated">Das Vorschaubild konnte nicht gespeichert werden.</target>
+            </trans-unit>
+            <trans-unit id="filenameSuffix" xml:space="preserve">
+                <source>preview</source>
+                <target xml:lang="de" state="translated">vorschaubild</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,15 @@
+{
+  "name": "codeq-video-preview-property-editor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "@mhsdesign/esbuild-neos-ui-extensibility": "^0.2.1",
+    "esbuild": "^0.15.13"
+  },
+  "overrides": {
+    "@neos-project/positional-array-sorter": "8.1.1"
+  }
+}

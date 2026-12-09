@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file original="" product-name="CodeQ.VideoPreviewPropertyEditor" source-language="en" datatype="plaintext">
+        <body>
+            <trans-unit id="takeFromVideo" xml:space="preserve">
+                <source>Take preview image from video</source>
+            </trans-unit>
+            <trans-unit id="loadingVideo" xml:space="preserve">
+                <source>Loading video …</source>
+            </trans-unit>
+            <trans-unit id="chooseFrameHint" xml:space="preserve">
+                <source>Move to the moment that should appear as the preview image.</source>
+            </trans-unit>
+            <trans-unit id="useFrame" xml:space="preserve">
+                <source>Use this image</source>
+            </trans-unit>
+            <trans-unit id="saving" xml:space="preserve">
+                <source>Saving …</source>
+            </trans-unit>
+            <trans-unit id="cancel" xml:space="preserve">
+                <source>Cancel</source>
+            </trans-unit>
+            <trans-unit id="videoLoadError" xml:space="preserve">
+                <source>The video could not be loaded.</source>
+            </trans-unit>
+            <trans-unit id="saveError" xml:space="preserve">
+                <source>The preview image could not be saved.</source>
+            </trans-unit>
+            <trans-unit id="filenameSuffix" xml:space="preserve">
+                <source>preview</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
