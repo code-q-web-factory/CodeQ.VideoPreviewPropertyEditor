@@ -4,6 +4,8 @@ A Neos inspector editor for the preview image of a video. It shows the Neos imag
 
 The texts are available in English and German.
 
+![An editor scrubs through a video in the Neos inspector and selects a frame to use as its preview image.](docs/select-video-preview-frame.webp)
+
 ## Installation
 
 ```bash
